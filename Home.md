@@ -4,9 +4,7 @@ Welcome to the Kamato wiki!
 
 ***
 
-### Main Pages
-
-* [Channel Teach]
+### Channel Teach
 * var Channel = require('./Classes/Channel.js');
 * var cl = new Channel({ channel: '頻道名稱', room: '房間名稱', socket: socket, io: io, auto: true });
 * 取得該頻道所有房間與人員：cl.watchallroom();
