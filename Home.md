@@ -10,7 +10,7 @@ Welcome to the Kamato wiki!
 * var Channel = require('./Classes/Channel.js');
 * var cl = new Channel({ channel: '頻道名稱', room: '房間名稱', socket: socket, io: io, auto: true });
 * 取得該頻道所有房間與人員：
-*    cl.watchallroom();
+    cl.watchallroom();
 * 取得同一頻道特定房間所有人員
 *    cl.watchoneroom('頻道名稱');
 * 發送資料給特定對象：
